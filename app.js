@@ -13,7 +13,5 @@ box2.addEventListener("click", (event) => {
 
 box3.addEventListener("click", ()=> {
     console.log("Box 3 clicked")
-    
-
 },true)
 
