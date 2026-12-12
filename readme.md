@@ -14,3 +14,13 @@ Topics Covered:
 - event.target
 - event.currentTarget
 - event.stopPropagation()
+
+Day 2 – JavaScript Digital Counter
+
+- Topics Covered:
+- setInterval()
+- clearInterval()
+- setTimeout()
+- Math.floor()
+- String.padStart()
+- Updating HTML Content with textContent
